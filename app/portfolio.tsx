@@ -65,7 +65,17 @@ export default function Portfolio() {
               <div className="visual-top"><span>PHILEMON MWENDWA / PROJECT</span><span>{project.number} — LEARNING</span></div>
               {project.visual === 'events' && <div className="project-concept event-concept"><div className="concept-sidebar"><b>EM.</b><i /><i /><i /><i /></div><div className="concept-main"><div className="concept-heading"><span>Event management</span><b>PROJECT OVERVIEW</b></div><div className="concept-highlight"><small>PLAN · ORGANIZE · MANAGE</small><strong>Events, made<br />easier to manage.</strong><span>Concept interface · Event Management System</span></div><div className="concept-tiles"><span>EVENT DETAILS</span><span>ATTENDEE INFO</span><span>PLANNING</span></div></div></div>}
               {project.visual === 'hotel' && <div className="hotel-concept"><div className="hotel-sidebar"><span>HM</span><i /><i /><i /></div><div className="hotel-main"><div className="hotel-heading"><span>Hotel management</span><small>PROJECT CONCEPT</small></div><div className="hotel-banner"><span>HOSPITALITY / OPERATIONS</span><strong>Thoughtful tools<br />for hotel teams.</strong><i /></div><div className="hotel-cards"><div><b>01</b><span>Guest information</span></div><div><b>02</b><span>Room operations</span></div><div><b>03</b><span>Daily management</span></div></div></div></div>}
-              <span className="project-open" aria-hidden="true"><ArrowUpRight /></span>
+              {project.liveUrl && (
+  <a
+    className="project-open"
+    href={project.liveUrl}
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label={`Open ${project.title} live demo`}
+  >
+    <ArrowUpRight />
+  </a>
+)}
             </div>
             <div className="project-meta"><div><p className="project-type">{project.type}</p><h3>{project.title}</h3></div><p className="project-description">{project.description}</p></div>
             <div className="tag-row">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
