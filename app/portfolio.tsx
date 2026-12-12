@@ -6,9 +6,10 @@ import { ArrowDownRight, ArrowUpRight, Menu, X } from 'lucide-react'
 const projects = [
   { number: '01', title: 'Event Management System', type: 'Software development project', description: 'A software project centered on organizing event information and management workflows.', tags: ['Event management', 'Software development'], category: 'Event management', visual: 'events' ,  liveUrl: 'https://events.com' },
   { number: '02', title: 'Hotel Management System', type: 'Software development project', description: 'A software project focused on supporting hotel management and day-to-day operations.', tags: ['Hotel management', 'Software development'], category: 'Hotel management', visual: 'hotel' ,  liveUrl:'https://sage-concha-9db2ea.netlify.app' },
+  { number: '03', title: 'Campus Connect', type: 'Software development project', description: 'A campus community platform concept for discovering events, forming study groups and sharing resources.', tags: ['Campus community', 'Software development'], category: 'Campus community', visual: 'campus', liveUrl: 'https://sage-concha-9db2ea.netlify.app' },
 ]
 
-const filters = ['All projects', 'Event management', 'Hotel management']
+const filters = ['All projects', 'Event management', 'Hotel management', 'Campus Community']
 
 export default function Portfolio() {
   const [filter, setFilter] = useState('All projects')
@@ -65,6 +66,7 @@ export default function Portfolio() {
               <div className="visual-top"><span>PHILEMON MWENDWA / PROJECT</span><span>{project.number} — LEARNING</span></div>
               {project.visual === 'events' && <div className="project-concept event-concept"><div className="concept-sidebar"><b>EM.</b><i /><i /><i /><i /></div><div className="concept-main"><div className="concept-heading"><span>Event management</span><b>PROJECT OVERVIEW</b></div><div className="concept-highlight"><small>PLAN · ORGANIZE · MANAGE</small><strong>Events, made<br />easier to manage.</strong><span>Concept interface · Event Management System</span></div><div className="concept-tiles"><span>EVENT DETAILS</span><span>ATTENDEE INFO</span><span>PLANNING</span></div></div></div>}
               {project.visual === 'hotel' && <div className="hotel-concept"><div className="hotel-sidebar"><span>HM</span><i /><i /><i /></div><div className="hotel-main"><div className="hotel-heading"><span>Hotel management</span><small>PROJECT CONCEPT</small></div><div className="hotel-banner"><span>HOSPITALITY / OPERATIONS</span><strong>Thoughtful tools<br />for hotel teams.</strong><i /></div><div className="hotel-cards"><div><b>01</b><span>Guest information</span></div><div><b>02</b><span>Room operations</span></div><div><b>03</b><span>Daily management</span></div></div></div></div>}
+{project.visual === 'campus' && <div className="project-concept campus-concept"><div className="campus-nav"><b>Campus Connect</b><span>Join</span></div><div className="campus-banner"><strong>Connect, learn, and<br />grow together.</strong></div><div className="campus-tiles"><span>EVENTS</span><span>STUDY GROUPS</span><span>RESOURCES</span></div></div>}
               {project.liveUrl && (
   <a
     className="project-open"
