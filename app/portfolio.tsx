@@ -6,7 +6,7 @@ import { ArrowDownRight, ArrowUpRight, Menu, X } from 'lucide-react'
 const projects = [
   { number: '01', title: 'Event Management System', type: 'Software development project', description: 'A software project centered on organizing event information and management workflows.', tags: ['Event management', 'Software development'], category: 'Event management', visual: 'events' ,  liveUrl: 'https://events.com' },
   { number: '02', title: 'Hotel Management System', type: 'Software development project', description: 'A software project focused on supporting hotel management and day-to-day operations.', tags: ['Hotel management', 'Software development'], category: 'Hotel management', visual: 'hotel' ,  liveUrl:'https://sage-concha-9db2ea.netlify.app' },
-  { number: '03', title: 'Campus Connect', type: 'Software development project', description: 'A campus community platform concept for discovering events, forming study groups and sharing resources.', tags: ['Campus community', 'Software development'], category: 'Campus community', visual: 'campus', liveUrl: 'https://sage-concha-9db2ea.netlify.app' },
+  { number: '03', title: 'Campus Connect', type: 'Software development project', description: 'A campus community platform concept for discovering events, forming study groups and sharing resources.', tags: ['Campus community', 'Software development'], category: 'Campus community', visual: 'campus', liveUrl: 'https://campocommunity.netlify.app' },
 ]
 
 const filters = ['All projects', 'Event management', 'Hotel management', 'Campus Community']
