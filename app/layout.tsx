@@ -10,6 +10,7 @@ export const metadata: Metadata = {
     icon: '/pm-icon.svg',
     apple: '/apple-iconn.png',
   },
+}
 
 export const viewport: Viewport = {
   colorScheme: 'light dark',
