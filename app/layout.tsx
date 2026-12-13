@@ -6,10 +6,11 @@ export const metadata: Metadata = {
   title: 'Philemon Mwendwa — Software Developer',
   description: 'Portfolio of Philemon Mwendwa, a software development graduate, computer science student, and aspiring software developer.',
   generator: 'v0.app',
-    icons: {
+  icons: {
     icon: '/pm-icon.svg',
     apple: '/apple-iconn.png',
   },
+}
 
 export const viewport: Viewport = {
   colorScheme: 'light dark',
