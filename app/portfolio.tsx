@@ -7,6 +7,12 @@ const projects = [
   { number: '01', title: 'Event Management System', type: 'Software development project', description: 'A software project centered on organizing event information and management workflows.', tags: ['Event management', 'Software development'], category: 'Event management', visual: 'events' ,  liveUrl: 'https://events.com' },
   { number: '02', title: 'Hotel Management System', type: 'Software development project', description: 'A software project focused on supporting hotel management and day-to-day operations.', tags: ['Hotel management', 'Software development'], category: 'Hotel management', visual: 'hotel' ,  liveUrl:'https://theeat.netlify.app' },
   { number: '03', title: 'Campus Connect', type: 'Software development project', description: 'A campus community platform concept for discovering events, forming study groups and sharing resources.', tags: ['Campus community', 'Software development'], category: 'Campus community', visual: 'campus', liveUrl: 'https://campocommunity.netlify.app' },
+  { number: '04', title: "COVID-19 Tracker",
+  description: "PLP Academy project: a Python script I later deployed as an interactive web dashboard of COVID-19 cases, deaths and vaccinations.",
+  tech: ["Python", "pandas", "Plotly", "Streamlit"],
+  live: "https://covidtrackerpy-f3xyrttfeyhacjj9a7hk7f.streamlit.app/",
+  github: "https://github.com/Mwendwa-codes/covid_tracker.py",
+},
 ]
 
 const filters = ['All projects', 'Event management', 'Hotel management', 'Campus Community']
